@@ -1,6 +1,14 @@
-#
-# https://help.github.com/articles/dealing-with-line-endings/
-#
-# These are explicitly windows files and should use crlf
-*.bat           text eol=crlf
+# Set default behavior to automatically normalize line endings
+* text=auto
 
+# Force Unix (LF) line endings for shell scripts and wrapper properties
+gradlew text eol=lf
+*.sh text eol=lf
+gradle/wrapper/gradle-wrapper.properties text eol=lf
+
+# Force Windows (CRLF) line endings for batch scripts
+gradlew.bat text eol=crlf
+*.bat text eol=crlf
+
+# Denote binary files so Git never modifies them
+*.jar binary
